@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gambit • Chess</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><strong><span id="logo"></span>Gambit</strong><button id="themes" title="Themes" aria-label="Themes"><i data-i="palette"></i><span id="world">Deep Space</span><span class="mobile">Themes</span><span class="caret"></span></button><button id="sound" title="Toggle sound"></button><button id="settings" title="Settings"><i data-i="settings-2"></i></button></nav></header>
+<main><section><div class="player" id="top"></div><div id="board" aria-label="Chessboard"></div><div class="player" id="bottom"></div></section>
+<aside><div class="card setup"><div class="switch"><button id="cpu"><i data-i="bot"></i>Computer</button><button id="local"><i data-i="users-round"></i>Local 1v1</button></div>
+<div id="difficulty"><label for="level">Difficulty <b id="levelName"></b></label><input id="level" type="range" min="1" max="10" value="4"></div>
+<div id="pass">Two players on this device</div></div>
+<div class="card moves"><div class="line"><i data-i="history"></i>Move history<button id="save" title="Download PGN"><i data-i="download"></i></button></div>
+<div id="list"></div><div class="controls"></div></div>
+<div class="actions"></div>
+<button class="primary" id="new"><i data-i="plus"></i>New game</button></aside></main>
+<dialog><div class="line"><span id="title"></span><button id="close" title="Close"><i data-i="x"></i></button></div><div id="content"></div></dialog><output hidden></output>
+<script type="module" src="game.js"></script></body></html>

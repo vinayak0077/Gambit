@@ -1,5 +1,12 @@
 # Gambit Chess
 
+**Play it live: [vinayak.stream/Gambit](https://www.vinayak.stream/Gambit/)**
+
+A chess game in the browser: play against Stockfish at adjustable difficulty, or local 1v1 on the same device. Themes, move history with review, undo, hints, board flip, and PGN export. No account, no build step.
+
+## Host it yourself
+
+
 Upload the extracted folder to a static host such as Netlify. The publish directory is the folder containing index.html. There is no build step. Keep the worker and WASM filenames together, serve .wasm as application/wasm, and allow same-origin workers and WebAssembly.
 
 For local play, open a terminal in this folder and run `python -m http.server 8000` (Windows can use `py -m http.server 8000`). Visit http://localhost:8000. Opening index.html by double click will block JavaScript modules or workers in most browsers. The game requires no internet connection when served locally.
